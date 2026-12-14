@@ -1,0 +1,17 @@
+name: WeatherApp
+options:
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  WeatherApp:
+    type: application
+    platform: iOS
+    sources:
+      - WeatherApp.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.eshaanvivek.weatherapp
+        INFOPLIST_KEY_CFBundleDisplayName: Weather
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_VERSION: 5.0
